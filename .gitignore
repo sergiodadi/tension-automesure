@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# configuration locale et données personnelles : ne jamais publier
+tension.conf
+identite.json
+serie-en-cours.json
+archives/
+simulation/

@@ -1,0 +1,16 @@
+# tension.conf : configuration de tension.sh
+# Copier vers /usr/local/etc/tension.conf (ou /etc/tension.conf, ou le chemin donné par $TENSION_CONF).
+# Format KEY=VALEUR, lignes commençant par # ignorées.
+
+# Destinataire des mails (-m, -t, -d)
+MAIL_TO=moi@example.org
+# Expéditeur (adresse acceptée par le relais mail local)
+MAIL_FROM=tension@example.org
+# Nom affiché de l'expéditeur
+MAIL_NOM=Tension
+# Répertoire des données (créé en 700, fichiers en 600)
+DATA_DIR=/var/lib/tension
+# Programme d'envoi compatible sendmail
+SENDMAIL=/usr/sbin/sendmail
+# Nom du serveur affiché en pied de page des mails et PDF (défaut : nom court de la machine)
+#NOM_SERVEUR=serveur
