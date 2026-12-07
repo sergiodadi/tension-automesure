@@ -15,9 +15,13 @@ par mois, par année et par série.
 > ⚠️ **Ce n'est pas un dispositif médical.** Le rapport aide à préparer une consultation ; il ne
 > remplace ni l'avis d'un médecin ni un diagnostic.
 
-| Rapport d'une série (PDF) | Statistiques (PDF) |
-|---|---|
-| ![Rapport d'une série](docs/apercu-serie.png) | ![Statistiques](docs/apercu-statistiques.png) |
+**Rapport d'une série (PDF)**
+
+![Rapport d'une série](docs/apercu-serie.png)
+
+**Statistiques (PDF)**
+
+![Statistiques](docs/apercu-statistiques.png)
 
 Exemples complets (données inventées) : [docs/exemple-serie.pdf](docs/exemple-serie.pdf),
 [docs/exemple-statistiques.pdf](docs/exemple-statistiques.pdf).
